@@ -18,14 +18,10 @@ void palindrome(char word[])
         if (word[i]!=word[j])
         {
             printf("Not Palindrome");
-            break;
+            return;
         }
-        else
-            {
-                printf("palindrome : %s ",word);
-                break;
-            }
             
-    }   
+    }
+    printf("Palindrome");
     
 }
